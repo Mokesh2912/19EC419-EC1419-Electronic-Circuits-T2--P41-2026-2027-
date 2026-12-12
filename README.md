@@ -1,0 +1,13 @@
+
+[exp 7 (1).pdf](https://github.com/user-attachments/files/36255730/exp.7.1.pdf)
+[Exp 3.pdf](https://github.com/user-attachments/files/36255729/Exp.3.pdf)
+[exp 9.pdf](https://github.com/user-attachments/files/36255724/exp.9.pdf)
+[exp 6.pdf](https://github.com/user-attachments/files/36255719/exp.6.pdf)
+[exp 10.pdf](https://github.com/user-attachments/files/36255718/exp.10.pdf)
+[exp 11.pdf](https://github.com/user-attachments/files/36255715/exp.11.pdf)
+[exp 12.pdf](https://github.com/user-attachments/files/36255714/exp.12.pdf)
+[Rectifier_lab_record_cropped (1).pdf](https://github.com/user-attachments/files/36255709/Rectifier_lab_record_cropped.1.pdf)
+[exp 5.pdf](https://github.com/user-attachments/files/36255699/exp.5.pdf)
+[exp 8.pdf](https://github.com/user-attachments/files/36255692/exp.8.pdf)
+[exp 4 (1).pdf](https://github.com/user-attachments/files/36255688/exp.4.1.pdf)
+[Single_Stage_Common_Emitter_Amplifier_Cropped.pdf](https://github.com/user-attachments/files/36255661/Single_Stage_Common_Emitter_Amplifier_Cropped.pdf)
